@@ -1,0 +1,9 @@
+{
+    "Thời gian load data (s)": 1.3716,
+    "Thời gian training (s)": 0.8396,
+    "AUC-ROC": 0.7165,
+    "Accuracy": 0.9971,
+    "F1-Score": 0.4058,
+    "Precision": 0.3146,
+    "Recall": 0.5714
+}
